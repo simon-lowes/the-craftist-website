@@ -26,7 +26,7 @@
     "react": "$react",
     "react-dom": "$react-dom",
     "@typescript-eslint/typescript-estree": {
-      "minimatch": "11.0.4"
+      "minimatch": "11.0.10"
     }
   },
   "devDependencies": {
